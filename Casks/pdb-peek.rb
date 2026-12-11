@@ -7,7 +7,7 @@ cask "pdb-peek" do
   desc "Offline molecular structure viewer with Finder Quick Look preview"
   homepage "https://github.com/djdeiter/PDB-Peek"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "PDB Peek.app"
 
