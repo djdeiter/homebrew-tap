@@ -1,6 +1,6 @@
 cask "pdb-peek" do
   version "1.0"
-  sha256 "341168eadf81788656c625ddef15b6039c4f77a71c4e02ca9edf1c6492d5725b"
+  sha256 "cf327c532fcb0072435044bbd41b417772405ca9384d93cc84dba0a66a405812"
 
   url "https://github.com/djdeiter/PDB-Peek/releases/download/v#{version}/PDB-Peek-#{version}.zip"
   name "PDB Peek"
